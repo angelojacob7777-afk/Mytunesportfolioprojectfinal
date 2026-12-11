@@ -1,0 +1,93 @@
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.app-root {
+    -fx-background-color: #f1f4f2;
+}
+
+.app-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #183b35;
+}
+
+.app-subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64736e;
+}
+
+.panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8px;
+    -fx-border-color: #dce5e0;
+    -fx-border-radius: 8px;
+    -fx-padding: 14px;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #274d43;
+}
+
+.button {
+    -fx-background-color: #e8efeb;
+    -fx-text-fill: #24483e;
+    -fx-background-radius: 5px;
+    -fx-padding: 7px 12px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #d7e5dd;
+}
+
+.text-field {
+    -fx-background-radius: 5px;
+    -fx-border-color: #cbd7d1;
+    -fx-border-radius: 5px;
+    -fx-padding: 7px;
+}
+
+.list-view, .table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e7e3;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #edf3ef;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #36574d;
+    -fx-font-weight: bold;
+}
+
+.list-cell:filled:selected, .table-row-cell:filled:selected {
+    -fx-background-color: #dcece3;
+    -fx-text-fill: #183b35;
+}
+
+.player-panel {
+    -fx-background-color: #183b35;
+    -fx-background-radius: 8px;
+    -fx-alignment: center-left;
+}
+
+.player-panel .button {
+    -fx-background-color: #f1f4f2;
+    -fx-text-fill: #183b35;
+}
+
+.player-panel .button:hover {
+    -fx-background-color: #dcece3;
+}
+
+.now-playing {
+    -fx-text-fill: white;
+    -fx-padding: 0 8px 0 12px;
+}
